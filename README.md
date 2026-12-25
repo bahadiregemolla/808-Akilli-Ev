@@ -13,7 +13,7 @@ ESP32 ile röle, dimmer, sensör ve OLED ekran kontrolü için hazırlanmış ok
 
 | Dosya | Açıklama |
 |---|---|
-| `808_Akilli_Ev.pdsprj` | Proteus projesi (şema ve PCB) |
+| `808_akilli_ev.pdsprj` | Proteus projesi (şema ve PCB) |
 | `PROTEUS.md` | Proteus projelerini inceleme ve düzeltme notları (İngilizce) |
 
 ## Devre

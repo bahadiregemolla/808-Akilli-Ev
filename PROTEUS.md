@@ -5,7 +5,7 @@ description: Use when reviewing, fixing or finishing a Proteus 8 project (.pdspr
 
 # PROTEUS - fixing and finishing a Proteus 8 project
 
-Learned on `808_Akilli_Ev.pdsprj` (Proteus 8.13, ESP32 smart-home board, 95.25 x 95.25 mm, single-sided copper).
+Learned on `808_akilli_ev.pdsprj` (Proteus 8.13, ESP32 smart-home board, 95.25 x 95.25 mm, single-sided copper).
 The file-format notes were found by experiment on that one version. Re-check them before trusting them on another version.
 
 ## 1. Workflow
